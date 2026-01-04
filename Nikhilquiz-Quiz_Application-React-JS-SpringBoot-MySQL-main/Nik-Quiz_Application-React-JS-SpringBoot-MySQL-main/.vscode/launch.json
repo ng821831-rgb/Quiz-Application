@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}",
+      "console": "internalConsole",
+      "timeout": 60000
+    },
+    {
+      "type": "java",
+      "name": "QuizAppApplication",
+      "request": "launch",
+      "mainClass": "com.example.check.QuizAppApplication",
+      "projectName": "Banking_System",
+      "console": "internalConsole",
+      "timeout": 60000
+    }
+  ]
+}
